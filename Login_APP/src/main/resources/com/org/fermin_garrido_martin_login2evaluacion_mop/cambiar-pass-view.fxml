@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.PasswordField?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<VBox alignment="CENTER" prefHeight="350.0" prefWidth="350.0" spacing="15.0" style="-fx-background-color: #f4f4f4;" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.org.fermin_garrido_martin_login2evaluacion_mop.controller.CambiarPassViewController">
+
+    <padding>
+        <Insets bottom="30.0" left="30.0" right="30.0" top="30.0" />
+    </padding>
+
+    <Label text="Seguridad de la Cuenta" textFill="#2b5797">
+        <font>
+            <Font name="System Bold" size="20.0" />
+        </font>
+    </Label>
+
+    <Label text="Verificación a doble factor requerida" textFill="#5b5b5b">
+        <VBox.margin>
+            <Insets bottom="15.0" />
+        </VBox.margin>
+    </Label>
+
+    <TextField fx:id="editNombreConfirma" prefHeight="35.0" promptText="Tu nombre exacto" />
+    <PasswordField fx:id="editPassAntigua" prefHeight="35.0" promptText="Contraseña actual" />
+    <PasswordField fx:id="editPassNueva" prefHeight="35.0" promptText="Nueva contraseña" />
+
+    <HBox alignment="CENTER" spacing="20.0">
+        <VBox.margin>
+            <Insets top="20.0" />
+        </VBox.margin>
+        <Button fx:id="btnCancelar" prefHeight="35.0" prefWidth="100.0" style="-fx-background-color: #5b5b5b; -fx-text-fill: white;" text="Cancelar" />
+        <Button fx:id="btnGuardarPass" prefHeight="35.0" prefWidth="130.0" style="-fx-background-color: #2b5797; -fx-text-fill: white; -fx-font-weight: bold;" text="Guardar Cambio" />
+    </HBox>
+
+</VBox>
